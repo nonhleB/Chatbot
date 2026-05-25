@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: ai-chatbot
+    env: node
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: ANTHROPIC_API_KEY
+        sync: false   # You'll set this in the Render dashboard
+      - key: NODE_ENV
+        value: production
